@@ -1,10 +1,10 @@
 # Crop Classification with Naive Bayes
 
-TerraSense uses seven soil and climate measurements to classify a crop. Start with a dataset example, change the measurements, and compare the browser model with two other classifiers evaluated on the same split.
+The classifier uses seven soil and climate measurements to classify a crop. Start with a dataset example, change the measurements, and compare the browser model with two other classifiers evaluated on the same split.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-**[Open TerraSense and explore the crop classifier](https://terrasense-crop-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
+**[Explore the crop classifier](https://terrasense-crop-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
 ## Try the experiment
 
@@ -14,7 +14,7 @@ TerraSense uses seven soil and climate measurements to classify a crop. Start wi
 
 ## Run locally
 
-Open `OPEN-TerraSense.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+Open `OPEN-naive-bayes-crop-classification.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
 
 ```sh
 python -m http.server 8000
@@ -64,7 +64,7 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
-| `OPEN-TerraSense.html` | Self-contained main-page preview |
+| `OPEN-naive-bayes-crop-classification.html` | Self-contained main-page preview |
 
 The [dataset](Crop_recommendation.csv) and [export script](scripts/export_model.py) connect the browser predictions to the Python experiment. The [research archive](research/original/) contains the historical source.
 

@@ -1,8 +1,8 @@
 # GitHub repository details
 
-Display name: **TerraSense — Crop Suitability Lab**
+Display name: **Crop Classification with Naive Bayes**
 
-Suggested repository name: `terrasense-crop-lab`
+Repository name: `naive-bayes-crop-classification`
 
 Description (paste in About):
 
@@ -18,11 +18,11 @@ In About, keep Deployments enabled. Show Releases or Packages only if you use th
 
 ## Rename after pushing
 
-In the existing GitHub repository, open Settings → General → Repository name. Enter `terrasense-crop-lab` and choose Rename. Then, inside your local Git clone:
+In the existing GitHub repository, open Settings → General → Repository name. Enter `naive-bayes-crop-classification` and choose Rename. Then, inside your local Git clone:
 
 ```powershell
-git remote set-url origin https://github.com/SOLANKYYY/terrasense-crop-lab.git
-python scripts/update_repo_links.py terrasense-crop-lab
+git remote set-url origin https://github.com/SOLANKYYY/naive-bayes-crop-classification.git
+python scripts/update_repo_links.py naive-bayes-crop-classification
 python scripts/build_standalone.py
 git add .
 git commit -m "Update repository links after rename"

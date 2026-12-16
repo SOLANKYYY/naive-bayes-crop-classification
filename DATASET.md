@@ -1,4 +1,4 @@
-# TerraSense: dataset and evidence
+# Crop Classification: dataset and evidence
 
 - Gaussian Naive Bayes: 99.55% test accuracy.
 - Random Forest: 99.55% test accuracy.
@@ -20,4 +20,4 @@ Crop_recommendation.csv is retained from the source repository. Its upstream col
 
 ## Sources
 
-- [Original repository](https://github.com/SOLANKYYY/ML-Soil-Suitability-Crop-Recommendation-System)
+- [Original repository](https://github.com/SOLANKYYY/naive-bayes-crop-classification)
