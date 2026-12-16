@@ -1,4 +1,4 @@
-# TerraSense — Crop Suitability Lab
+# Crop Classification with Naive Bayes
 
 TerraSense uses seven soil and climate measurements to classify a crop. Start with a dataset example, change the measurements, and compare the browser model with two other classifiers evaluated on the same split.
 
